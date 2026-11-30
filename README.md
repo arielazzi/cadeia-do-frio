@@ -39,6 +39,8 @@ A tabela abaixo resume cada módulo do projeto e sua responsabilidade:
 Instala as dependências do projeto:
 
 ```bash
+python -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 ```
 

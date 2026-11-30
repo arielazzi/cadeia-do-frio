@@ -2,10 +2,8 @@ import math
 
 from borda import ESTIMAR_ATE, Borda
 
-
 def leitura(temp):
     return {"temp": temp, "minuto": 0}
-
 
 def test_pico_e_descartado_e_repete_a_ultima():
     b = Borda("vacinas")
